@@ -42,6 +42,8 @@ $lang = array_merge($lang, array(
 	'TITLE_LENGTH_EXPLAIN'	=>'Indiquez ici le nombre de caractères auquel le texte de l’infobulle doit être tronqué si la description est trop longue.',
 	'ACP_GLOSSARY_FORUMS'	=> 'Sélection des forums',
 	'ACP_GLOSSARY_ENABLED'	=> 'Valider le glossaire',
+	'LEX_ERROR'			=> 'Erreur',
+	'LEX_NOT_FOUND'		=> 'Terme non trouvé.',
 
 
 ));
