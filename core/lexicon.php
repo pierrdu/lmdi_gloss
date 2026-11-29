@@ -109,12 +109,12 @@ class lexicon
 			}
 			else
 			{
-				$entry = '<div id="glosspop"><div class="lex-body"><p id="lextext">Term not found.</p></div></div>';
+				$entry = '<div id="glosspop"><div class="lex-body"><p id="lextext">' . $this->language->lang('LEX_NOT_FOUND') . '</p></div></div>';
 			}
 		}
 		else
 		{
-			$entry = '<div id="glosspop"><div class="lex-body"><p id="lextext">Error</p></div></div>';
+			$entry = '<div id="glosspop"><div class="lex-body"><p id="lextext">' . $this->language->lang('LEX_ERROR') . '</p></div></div>';
 		}
 		$json_response = new \phpbb\json_response;
 		$json_response->send($entry, true);
