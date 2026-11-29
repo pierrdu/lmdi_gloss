@@ -43,5 +43,8 @@ $lang = array_merge($lang, array(
 	'TITLE_LENGTH_EXPLAIN'	=>'Set here the maximum length of the text displayed by the tooltip. The description text will be truncated if longer.',
 	'ACP_GLOSSARY_FORUMS'	=> 'Forum selection',
 	'ACP_GLOSSARY_ENABLED'	=> 'Enable glossary',
+	'LEX_ERROR'			=> 'Error',
+	'LEX_NOT_FOUND'		=> 'Term not found.',
+
 
 ));
