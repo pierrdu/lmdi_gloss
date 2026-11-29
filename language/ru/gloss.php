@@ -45,5 +45,8 @@ $lang = array_merge($lang, array(
 	'TITLE_LENGTH_EXPLAIN'  => 'Укажите максимальную длину текста (количество знаков), отображаемого в всплывающей подсказке. Значение термина будет обрезано, если привысит кол-во знаков.',
 	'ACP_GLOSSARY_FORUMS'	=> 'Forum selection',
 	'ACP_GLOSSARY_ENABLED'	=> 'Enable glossary',
+	'LEX_ERROR'			=> 'Error',
+	'LEX_NOT_FOUND'		=> 'Term not found.',
+
 
 ));
