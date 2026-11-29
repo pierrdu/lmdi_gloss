@@ -45,6 +45,8 @@ $lang = array_merge($lang, array(
 	'TITLE_LENGTH_EXPLAIN'	=>'Stell hier die max. Länge des Textes im Tooltip. Wenn der Text der Begriffserklärung länger ist, wird er abgeschnitten.',
 	'ACP_GLOSSARY_FORUMS'	=> 'Forenauswahl',
 	'ACP_GLOSSARY_ENABLED'	=> 'Glossar aktivieren',
+	'LEX_ERROR'			=> 'Error',
+	'LEX_NOT_FOUND'		=> 'Begriff nicht gefunden.',
 
 
 ));
